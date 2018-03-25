@@ -83,4 +83,14 @@ Head of the snake hits the wall (or) head of the snake hits its body.
 3.Sound effect when the snake hit the wall.
 
 ***
+# Functional Issues
+In the Snake Master game screen there is a button with the tag “I Dare You to Press Me”, which essentially adds more food for the snake in the game. But it only adds the food on a random number basis from 0 to 3. 
 
+![issue1](FI1.jpg)
+![](fi2.jpg)
+![](FI2.JPG)
+If it matches random number 3, then only the game adds food for snake with a pop-up message and the rest of the times there are also popup messages but doesn’t level up. Also when the popup message occurs or the dare button is pressed the game does not get paused. So the player has to close the message box then move the snake, while the game is still going on in the background. 
+
+In the figure above shows that the game is not pausing. Also the score box only saves the score from the previous game, even that gets removed when a player starts a new game. When the game is reset, the highest score doesn’t get saved anywhere. 
+
+***
