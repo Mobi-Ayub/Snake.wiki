@@ -1,6 +1,6 @@
 **# List of all files and description**<br/>
 BodyPart.cs <br/>
-- This class represent the snake body part,derived from GamePart.<br/>
+-This class represent the snake body part,derived from GamePart.<br/>
 
 FoodManager.cs<br/>
 
