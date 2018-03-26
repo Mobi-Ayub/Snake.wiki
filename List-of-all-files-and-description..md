@@ -1,6 +1,8 @@
 **# List of all files and description**
 BodyPart.cs 
 - This class represent the snake body part,derived from GamePart.
+***
+
 FoodManager.cs
 -This class is to manages food pellets,including spawning,destruction, and collision detection.
 FoodPellet.cs
