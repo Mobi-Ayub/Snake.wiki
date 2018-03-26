@@ -93,3 +93,6 @@ If it matches random number 3, then only the game adds food for snake with a pop
 In the figure above shows that the game is not pausing. Also the score box only saves the score from the previous game, even that gets removed when a player starts a new game. When the game is reset, the highest score doesn’t get saved anywhere. 
 ![](FI4.JPG)
 ***
+# Conversion of Codes Issue
+Conversion of codes can be not needed as the program is a fully pure C# program. The conversion of codes also requires a level of understanding on programming languages and it might consumes a lot of time and skills. Since we do not really have the time and skills it will be better if we just stick on the original pure C# of the program codes.
+***
