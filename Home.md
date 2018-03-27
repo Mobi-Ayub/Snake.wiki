@@ -98,10 +98,10 @@ Conversion of codes can be not needed as the program is a fully pure C# program.
 ***
 # List unused resources and code
 a)	System.Linq; System.Collections.Generic; System.Threading.Tasks; is unnecessary usings in Program.
-
+![Unused list](ProgramFile.PNG)
 b)	Using System.ComponentModel; System.Data; System.Linq; System.Text; System.Threading.Tasks; System.Diagnostics; is unnecessary usings in Form1.
-
+![Unused list](FormFile.PNG)
 c)	Usings System.Text; System.Threading.Tasks; is unnecessary usings in SnakePlayer.
-
+![Unused list](SnakePlayer.PNG)
 
 ***
