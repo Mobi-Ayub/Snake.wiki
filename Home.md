@@ -96,3 +96,12 @@ In the figure above shows that the game is not pausing. Also the score box only 
 # Conversion of Codes Issue
 Conversion of codes can be not needed as the program is a fully pure C# program. The conversion of codes also requires a level of understanding on programming languages and it might consumes a lot of time and skills. Since we do not really have the time and skills it will be better if we just stick on the original pure C# of the program codes.
 ***
+# List unused resources and code
+a)	System.Linq; System.Collections.Generic; System.Threading.Tasks; is unnecessary usings in Program.
+
+b)	Using System.ComponentModel; System.Data; System.Linq; System.Text; System.Threading.Tasks; System.Diagnostics; is unnecessary usings in Form1.
+
+c)	Usings System.Text; System.Threading.Tasks; is unnecessary usings in SnakePlayer.
+
+
+***
